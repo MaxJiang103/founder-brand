@@ -2,7 +2,7 @@
 
 A 3D coordinate system for managing founder-brand content memory and writing on-brand copy that stays anchored to who you are, what you ship, and what you uniquely know.
 
-**Author:** Max (@maxjiang) · Hockey Stick Growth
+**Author:** Max (@maxjiang) ·
 
 ## The Model
 
